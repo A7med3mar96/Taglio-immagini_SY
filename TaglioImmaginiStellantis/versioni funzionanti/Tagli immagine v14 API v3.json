@@ -1,0 +1,5425 @@
+{
+  "17": {
+    "inputs": {
+      "model_name": "yolov8l-seg  (88.11MB)"
+    },
+    "class_type": "Load Yolov8 Model",
+    "_meta": {
+      "title": "Load Yolov8 Model"
+    }
+  },
+  "22": {
+    "inputs": {
+      "Text": "truck,car,person,parking meter,gas fuel,text, charging column"
+    },
+    "class_type": "DF_Text",
+    "_meta": {
+      "title": "Text"
+    }
+  },
+  "35": {
+    "inputs": {
+      "mask": [
+        "691",
+        2
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "50": {
+    "inputs": {
+      "any_value": [
+        "691",
+        2
+      ]
+    },
+    "class_type": "Show any to JSON [Crystools]",
+    "_meta": {
+      "title": "🪛 Show any to JSON"
+    }
+  },
+  "72": {
+    "inputs": {
+      "expression": "(b - a) * (1 + c)",
+      "a": [
+        "251",
+        2
+      ],
+      "b": [
+        "258",
+        1
+      ],
+      "c": [
+        "318",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ x"
+    }
+  },
+  "76": {
+    "inputs": {
+      "width": [
+        "770",
+        0
+      ],
+      "height": [
+        "772",
+        0
+      ],
+      "batch_size": 1,
+      "color": 0
+    },
+    "class_type": "EmptyImage",
+    "_meta": {
+      "title": "EmptyImage"
+    }
+  },
+  "90": {
+    "inputs": {
+      "expression": "(b - a) * (1 + c)",
+      "a": [
+        "251",
+        3
+      ],
+      "b": [
+        "259",
+        1
+      ],
+      "c": [
+        "318",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ y"
+    }
+  },
+  "93": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "72",
+        1
+      ],
+      "b": [
+        "94",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto x"
+    }
+  },
+  "94": {
+    "inputs": {
+      "image": [
+        "419",
+        0
+      ]
+    },
+    "class_type": "Get Image Size",
+    "_meta": {
+      "title": "Get Image Size"
+    }
+  },
+  "98": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "90",
+        1
+      ],
+      "b": [
+        "94",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto y"
+    }
+  },
+  "100": {
+    "inputs": {
+      "images": [
+        "139",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "102": {
+    "inputs": {
+      "mode": "rescale",
+      "supersample": "true",
+      "resampling": "lanczos",
+      "rescale_factor": [
+        "149",
+        0
+      ],
+      "resize_width": 1025,
+      "resize_height": 1536,
+      "image": [
+        "458",
+        0
+      ]
+    },
+    "class_type": "Image Resize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "139": {
+    "inputs": {
+      "overlay_resize": "None",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "196",
+        0
+      ],
+      "y_offset": [
+        "197",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "419",
+        0
+      ],
+      "overlay_image": [
+        "102",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "146": {
+    "inputs": {
+      "expression": "((a-(b*c))/2)",
+      "a": [
+        "94",
+        0
+      ],
+      "b": [
+        "72",
+        1
+      ],
+      "c": [
+        "149",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "posizione x centrata"
+    }
+  },
+  "149": {
+    "inputs": {
+      "condition": "A > B",
+      "require_inputs": true,
+      "NOT": false,
+      "custom_expression": "",
+      "A": [
+        "93",
+        1
+      ],
+      "B": [
+        "98",
+        1
+      ],
+      "TRUE_IN": [
+        "98",
+        1
+      ],
+      "FALSE_IN": [
+        "93",
+        1
+      ]
+    },
+    "class_type": "IfConditionSelector",
+    "_meta": {
+      "title": "🔀 IF (Condition Selector)"
+    }
+  },
+  "156": {
+    "inputs": {
+      "float": [
+        "149",
+        0
+      ]
+    },
+    "class_type": "Float To Number (mtb)",
+    "_meta": {
+      "title": "Float To Number (mtb)"
+    }
+  },
+  "157": {
+    "inputs": {
+      "text_0": "1.1855104281009878",
+      "text": [
+        "158",
+        0
+      ]
+    },
+    "class_type": "ShowText|pysssss",
+    "_meta": {
+      "title": "Show Text 🐍"
+    }
+  },
+  "158": {
+    "inputs": {
+      "number": [
+        "156",
+        0
+      ]
+    },
+    "class_type": "Number to Text",
+    "_meta": {
+      "title": "Number to Text"
+    }
+  },
+  "185": {
+    "inputs": {
+      "image": [
+        "458",
+        0
+      ]
+    },
+    "class_type": "Get Image Size",
+    "_meta": {
+      "title": "Get Image Size"
+    }
+  },
+  "195": {
+    "inputs": {
+      "expression": "((a-(b*c))/2)",
+      "a": [
+        "94",
+        1
+      ],
+      "b": [
+        "90",
+        1
+      ],
+      "c": [
+        "149",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "posizione y centrata"
+    }
+  },
+  "196": {
+    "inputs": {
+      "expression": "c-a*b",
+      "a": [
+        "198",
+        1
+      ],
+      "b": [
+        "149",
+        0
+      ],
+      "c": [
+        "146",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Math Expression 🐍"
+    }
+  },
+  "197": {
+    "inputs": {
+      "expression": "c-a*b",
+      "a": [
+        "199",
+        0
+      ],
+      "b": [
+        "149",
+        0
+      ],
+      "c": [
+        "195",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Math Expression 🐍"
+    }
+  },
+  "198": {
+    "inputs": {
+      "expression": "a - ((b-a) * (c/2))",
+      "a": [
+        "251",
+        2
+      ],
+      "b": [
+        "258",
+        1
+      ],
+      "c": [
+        "318",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Math Expression 🐍"
+    }
+  },
+  "199": {
+    "inputs": {
+      "expression": "a - ((b-a) * (c/2))",
+      "a": [
+        "251",
+        3
+      ],
+      "b": [
+        "259",
+        1
+      ],
+      "c": [
+        "318",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Math Expression 🐍"
+    }
+  },
+  "200": {
+    "inputs": {
+      "unet_name": "flux1-fill-dev.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model"
+    }
+  },
+  "201": {
+    "inputs": {
+      "clip_name1": "clip_l.safetensors",
+      "clip_name2": "t5xxl_fp16.safetensors",
+      "type": "flux",
+      "device": "default"
+    },
+    "class_type": "DualCLIPLoader",
+    "_meta": {
+      "title": "DualCLIPLoader"
+    }
+  },
+  "202": {
+    "inputs": {
+      "vae_name": "ae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "203": {
+    "inputs": {
+      "model": [
+        "200",
+        0
+      ]
+    },
+    "class_type": "DifferentialDiffusion",
+    "_meta": {
+      "title": "Differential Diffusion"
+    }
+  },
+  "204": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "201",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "205": {
+    "inputs": {
+      "text": "text, texts, logo, car, people, words, word, letters, letter",
+      "clip": [
+        "201",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "206": {
+    "inputs": {
+      "guidance": 30,
+      "conditioning": [
+        "204",
+        0
+      ]
+    },
+    "class_type": "FluxGuidance",
+    "_meta": {
+      "title": "FluxGuidance"
+    }
+  },
+  "207": {
+    "inputs": {
+      "noise_mask": false,
+      "positive": [
+        "206",
+        0
+      ],
+      "negative": [
+        "205",
+        0
+      ],
+      "vae": [
+        "202",
+        0
+      ],
+      "pixels": [
+        "244",
+        0
+      ],
+      "mask": [
+        "241",
+        0
+      ]
+    },
+    "class_type": "InpaintModelConditioning",
+    "_meta": {
+      "title": "InpaintModelConditioning"
+    }
+  },
+  "208": {
+    "inputs": {
+      "seed": [
+        "825",
+        2
+      ],
+      "steps": 25,
+      "cfg": 3,
+      "sampler_name": "euler",
+      "scheduler": "beta",
+      "denoise": 0.9000000000000001,
+      "model": [
+        "203",
+        0
+      ],
+      "positive": [
+        "207",
+        0
+      ],
+      "negative": [
+        "207",
+        1
+      ],
+      "latent_image": [
+        "207",
+        2
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "227": {
+    "inputs": {
+      "image": [
+        "102",
+        0
+      ]
+    },
+    "class_type": "Get Image Size",
+    "_meta": {
+      "title": "Get Image Size"
+    }
+  },
+  "228": {
+    "inputs": {
+      "color": "white",
+      "height": [
+        "227",
+        1
+      ],
+      "width": [
+        "227",
+        0
+      ]
+    },
+    "class_type": "SolidColor",
+    "_meta": {
+      "title": "Solid Color"
+    }
+  },
+  "234": {
+    "inputs": {
+      "overlay_resize": "None",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "196",
+        0
+      ],
+      "y_offset": [
+        "197",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "419",
+        0
+      ],
+      "overlay_image": [
+        "228",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "236": {
+    "inputs": {
+      "method": "intensity",
+      "image": [
+        "234",
+        0
+      ]
+    },
+    "class_type": "Image To Mask",
+    "_meta": {
+      "title": "Image To Mask"
+    }
+  },
+  "237": {
+    "inputs": {
+      "mask": [
+        "589",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "238": {
+    "inputs": {
+      "samples": [
+        "208",
+        0
+      ],
+      "vae": [
+        "202",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode"
+    }
+  },
+  "239": {
+    "inputs": {
+      "images": [
+        "238",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "240": {
+    "inputs": {
+      "mask": [
+        "236",
+        0
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "InvertMask"
+    }
+  },
+  "241": {
+    "inputs": {
+      "expand": 7,
+      "tapered_corners": false,
+      "mask": [
+        "589",
+        0
+      ]
+    },
+    "class_type": "GrowMask",
+    "_meta": {
+      "title": "GrowMask"
+    }
+  },
+  "242": {
+    "inputs": {
+      "fill": "telea",
+      "falloff": 0,
+      "image": [
+        "590",
+        0
+      ],
+      "mask": [
+        "241",
+        0
+      ]
+    },
+    "class_type": "INPAINT_MaskedFill",
+    "_meta": {
+      "title": "Fill Masked Area"
+    }
+  },
+  "244": {
+    "inputs": {
+      "blur": 3,
+      "falloff": 0,
+      "image": [
+        "242",
+        0
+      ],
+      "mask": [
+        "241",
+        0
+      ]
+    },
+    "class_type": "INPAINT_MaskedBlur",
+    "_meta": {
+      "title": "Blur Masked Area"
+    }
+  },
+  "245": {
+    "inputs": {
+      "mask1": [
+        "691",
+        2
+      ]
+    },
+    "class_type": "ImpactMakeMaskList",
+    "_meta": {
+      "title": "Make Mask List"
+    }
+  },
+  "246": {
+    "inputs": {
+      "masks": [
+        "245",
+        0
+      ]
+    },
+    "class_type": "ImpactFlattenMask",
+    "_meta": {
+      "title": "Flatten Mask Batch"
+    }
+  },
+  "247": {
+    "inputs": {
+      "mask": [
+        "246",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "248": {
+    "inputs": {
+      "mask": [
+        "246",
+        0
+      ]
+    },
+    "class_type": "MaskToImage",
+    "_meta": {
+      "title": "Convert Mask to Image"
+    }
+  },
+  "251": {
+    "inputs": {
+      "padding": 0,
+      "blur": 0,
+      "mask": [
+        "566",
+        0
+      ]
+    },
+    "class_type": "MaskBoundingBox+",
+    "_meta": {
+      "title": "🔧 Mask Bounding Box"
+    }
+  },
+  "252": {
+    "inputs": {
+      "images": [
+        "251",
+        1
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "253": {
+    "inputs": {
+      "mask": [
+        "251",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "258": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "251",
+        2
+      ],
+      "b": [
+        "251",
+        4
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "xMax"
+    }
+  },
+  "259": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "251",
+        3
+      ],
+      "b": [
+        "251",
+        5
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "yMax"
+    }
+  },
+  "263": {
+    "inputs": {
+      "images": [
+        "689",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "264": {
+    "inputs": {
+      "images": [
+        "265",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "265": {
+    "inputs": {
+      "mask": [
+        "689",
+        1
+      ]
+    },
+    "class_type": "MaskToImage",
+    "_meta": {
+      "title": "Convert Mask to Image"
+    }
+  },
+  "266": {
+    "inputs": {
+      "method": "intensity",
+      "image": [
+        "265",
+        0
+      ]
+    },
+    "class_type": "Image To Mask",
+    "_meta": {
+      "title": "Image To Mask"
+    }
+  },
+  "269": {
+    "inputs": {
+      "mask": [
+        "270",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "270": {
+    "inputs": {
+      "masks": [
+        "272",
+        0
+      ]
+    },
+    "class_type": "ImpactFlattenMask",
+    "_meta": {
+      "title": "Flatten Mask Batch"
+    }
+  },
+  "271": {
+    "inputs": {
+      "mask": [
+        "270",
+        0
+      ]
+    },
+    "class_type": "MaskToImage",
+    "_meta": {
+      "title": "Convert Mask to Image"
+    }
+  },
+  "272": {
+    "inputs": {
+      "mask1": [
+        "266",
+        0
+      ]
+    },
+    "class_type": "ImpactMakeMaskList",
+    "_meta": {
+      "title": "Make Mask List"
+    }
+  },
+  "273": {
+    "inputs": {
+      "op": "union (max)",
+      "clamp_result": "yes",
+      "round_result": "no",
+      "image1": [
+        "248",
+        0
+      ],
+      "image2": [
+        "271",
+        0
+      ]
+    },
+    "class_type": "Combine Masks",
+    "_meta": {
+      "title": "Combine Masks"
+    }
+  },
+  "274": {
+    "inputs": {
+      "images": [
+        "273",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "276": {
+    "inputs": {
+      "method": "intensity",
+      "image": [
+        "273",
+        0
+      ]
+    },
+    "class_type": "Image To Mask",
+    "_meta": {
+      "title": "Image To Mask"
+    }
+  },
+  "277": {
+    "inputs": {
+      "overlay_resize": "Fit",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "288",
+        0
+      ],
+      "y_offset": [
+        "292",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "419",
+        0
+      ],
+      "overlay_image": [
+        "458",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "278": {
+    "inputs": {
+      "images": [
+        "277",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "283": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "185",
+        0
+      ],
+      "b": [
+        "94",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto x"
+    }
+  },
+  "284": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "185",
+        1
+      ],
+      "b": [
+        "94",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto y"
+    }
+  },
+  "285": {
+    "inputs": {
+      "expression": "a*b",
+      "a": [
+        "185",
+        0
+      ],
+      "b": [
+        "468",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Wi"
+    }
+  },
+  "286": {
+    "inputs": {
+      "expression": "a*b",
+      "a": [
+        "185",
+        1
+      ],
+      "b": [
+        "468",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Hi"
+    }
+  },
+  "288": {
+    "inputs": {
+      "condition": "A < B",
+      "require_inputs": true,
+      "NOT": false,
+      "custom_expression": "",
+      "A": [
+        "285",
+        1
+      ],
+      "B": [
+        "94",
+        0
+      ],
+      "TRUE_IN": [
+        "289",
+        0
+      ],
+      "FALSE_IN": [
+        "291",
+        0
+      ]
+    },
+    "class_type": "IfConditionSelector",
+    "_meta": {
+      "title": "🔀 IF (Condition Selector)"
+    }
+  },
+  "289": {
+    "inputs": {
+      "expression": "(a-b)/2",
+      "a": [
+        "94",
+        0
+      ],
+      "b": [
+        "285",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "centraturaX"
+    }
+  },
+  "291": {
+    "inputs": {
+      "value": 0
+    },
+    "class_type": "easy int",
+    "_meta": {
+      "title": "Int"
+    }
+  },
+  "292": {
+    "inputs": {
+      "condition": "A < B",
+      "require_inputs": true,
+      "NOT": false,
+      "custom_expression": "",
+      "A": [
+        "286",
+        1
+      ],
+      "B": [
+        "94",
+        1
+      ],
+      "TRUE_IN": [
+        "293",
+        0
+      ],
+      "FALSE_IN": [
+        "291",
+        0
+      ]
+    },
+    "class_type": "IfConditionSelector",
+    "_meta": {
+      "title": "🔀 IF (Condition Selector)"
+    }
+  },
+  "293": {
+    "inputs": {
+      "expression": "(a-b)/2",
+      "a": [
+        "94",
+        1
+      ],
+      "b": [
+        "286",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "centraturaY"
+    }
+  },
+  "294": {
+    "inputs": {
+      "condition": "A == B",
+      "require_inputs": false,
+      "NOT": false,
+      "custom_expression": "2*a == 5*b+2",
+      "A": [
+        "297",
+        0
+      ],
+      "B": [
+        "299",
+        0
+      ]
+    },
+    "class_type": "IfConditionSelector",
+    "_meta": {
+      "title": "🔀 IF (Condition Selector)"
+    }
+  },
+  "297": {
+    "inputs": {
+      "value": 0
+    },
+    "class_type": "easy int",
+    "_meta": {
+      "title": "Int"
+    }
+  },
+  "299": {
+    "inputs": {
+      "value": 0
+    },
+    "class_type": "easy int",
+    "_meta": {
+      "title": "Int"
+    }
+  },
+  "300": {
+    "inputs": {
+      "boolean": [
+        "294",
+        0
+      ],
+      "on_true": [
+        "139",
+        0
+      ],
+      "on_false": [
+        "277",
+        0
+      ]
+    },
+    "class_type": "Switch image [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch image"
+    }
+  },
+  "301": {
+    "inputs": {
+      "boolean": [
+        "294",
+        0
+      ],
+      "on_true": [
+        "240",
+        0
+      ],
+      "on_false": [
+        "305",
+        0
+      ]
+    },
+    "class_type": "Switch mask [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch mask"
+    }
+  },
+  "302": {
+    "inputs": {
+      "overlay_resize": "Fit",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "288",
+        0
+      ],
+      "y_offset": [
+        "292",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "419",
+        0
+      ],
+      "overlay_image": [
+        "303",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "303": {
+    "inputs": {
+      "color": "white",
+      "height": [
+        "286",
+        0
+      ],
+      "width": [
+        "285",
+        0
+      ]
+    },
+    "class_type": "SolidColor",
+    "_meta": {
+      "title": "Solid Color"
+    }
+  },
+  "304": {
+    "inputs": {
+      "method": "intensity",
+      "image": [
+        "302",
+        0
+      ]
+    },
+    "class_type": "Image To Mask",
+    "_meta": {
+      "title": "Image To Mask"
+    }
+  },
+  "305": {
+    "inputs": {
+      "mask": [
+        "304",
+        0
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "InvertMask"
+    }
+  },
+  "310": {
+    "inputs": {
+      "overlay_resize": "None",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "196",
+        0
+      ],
+      "y_offset": [
+        "197",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "238",
+        0
+      ],
+      "overlay_image": [
+        "102",
+        0
+      ],
+      "optional_mask": [
+        "451",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "312": {
+    "inputs": {
+      "boolean": [
+        "294",
+        0
+      ],
+      "on_true": [
+        "472",
+        0
+      ],
+      "on_false": [
+        "470",
+        0
+      ]
+    },
+    "class_type": "Switch image [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch image"
+    }
+  },
+  "313": {
+    "inputs": {
+      "overlay_resize": "Fit",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "288",
+        0
+      ],
+      "y_offset": [
+        "292",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "238",
+        0
+      ],
+      "overlay_image": [
+        "458",
+        0
+      ],
+      "optional_mask": [
+        "589",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "315": {
+    "inputs": {
+      "rgthree_comparer": {
+        "images": [
+          {
+            "name": "A",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_dprze_00157_.png&type=temp&subfolder=&rand=0.46669464037470765"
+          },
+          {
+            "name": "B",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_dprze_00158_.png&type=temp&subfolder=&rand=0.36696911221772743"
+          }
+        ]
+      },
+      "image_a": [
+        "312",
+        0
+      ],
+      "image_b": [
+        "238",
+        0
+      ]
+    },
+    "class_type": "Image Comparer (rgthree)",
+    "_meta": {
+      "title": "Image Comparer (rgthree)"
+    }
+  },
+  "318": {
+    "inputs": {
+      "value": 0
+    },
+    "class_type": "FloatConstant",
+    "_meta": {
+      "title": "Float Constant"
+    }
+  },
+  "334": {
+    "inputs": {
+      "overlay_resize": "Fit",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "288",
+        0
+      ],
+      "y_offset": [
+        "292",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "366",
+        0
+      ],
+      "overlay_image": [
+        "357",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "335": {
+    "inputs": {
+      "method": "intensity",
+      "image": [
+        "334",
+        0
+      ]
+    },
+    "class_type": "Image To Mask",
+    "_meta": {
+      "title": "Image To Mask"
+    }
+  },
+  "349": {
+    "inputs": {
+      "boolean": [
+        "294",
+        0
+      ],
+      "on_true": [
+        "355",
+        0
+      ],
+      "on_false": [
+        "352",
+        0
+      ]
+    },
+    "class_type": "Switch mask [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch mask"
+    }
+  },
+  "351": {
+    "inputs": {
+      "boolean": [
+        "456",
+        0
+      ],
+      "on_true": [
+        "349",
+        0
+      ],
+      "on_false": [
+        "301",
+        0
+      ]
+    },
+    "class_type": "Switch mask [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch mask"
+    }
+  },
+  "352": {
+    "inputs": {
+      "mask": [
+        "335",
+        0
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "InvertMask"
+    }
+  },
+  "353": {
+    "inputs": {
+      "method": "intensity",
+      "image": [
+        "354",
+        0
+      ]
+    },
+    "class_type": "Image To Mask",
+    "_meta": {
+      "title": "Image To Mask"
+    }
+  },
+  "354": {
+    "inputs": {
+      "overlay_resize": "None",
+      "resize_method": "area",
+      "rescale_factor": [
+        "149",
+        0
+      ],
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "196",
+        0
+      ],
+      "y_offset": [
+        "197",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "366",
+        0
+      ],
+      "overlay_image": [
+        "358",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "355": {
+    "inputs": {
+      "mask": [
+        "353",
+        0
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "InvertMask"
+    }
+  },
+  "357": {
+    "inputs": {
+      "mask": [
+        "458",
+        1
+      ]
+    },
+    "class_type": "MaskToImage",
+    "_meta": {
+      "title": "Convert Mask to Image"
+    }
+  },
+  "358": {
+    "inputs": {
+      "mode": "rescale",
+      "supersample": "true",
+      "resampling": "lanczos",
+      "rescale_factor": [
+        "149",
+        0
+      ],
+      "resize_width": 1382,
+      "resize_height": 1536,
+      "image": [
+        "357",
+        0
+      ]
+    },
+    "class_type": "Image Resize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "359": {
+    "inputs": {
+      "mask": [
+        "352",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "360": {
+    "inputs": {
+      "mask": [
+        "355",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "361": {
+    "inputs": {
+      "boolean": [
+        "456",
+        0
+      ],
+      "on_true": [
+        "362",
+        0
+      ],
+      "on_false": [
+        "596",
+        0
+      ]
+    },
+    "class_type": "Switch image [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch image"
+    }
+  },
+  "362": {
+    "inputs": {
+      "method": "invert",
+      "images": [
+        "300",
+        0
+      ],
+      "mask": [
+        "351",
+        0
+      ]
+    },
+    "class_type": "AlphaChanelAddByMask",
+    "_meta": {
+      "title": "AlphaChanelAddByMask"
+    }
+  },
+  "363": {
+    "inputs": {
+      "images": [
+        "362",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "365": {
+    "inputs": {
+      "images": [
+        "300",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "366": {
+    "inputs": {
+      "image": [
+        "419",
+        0
+      ]
+    },
+    "class_type": "ImageInvert",
+    "_meta": {
+      "title": "Invert Image"
+    }
+  },
+  "367": {
+    "inputs": {
+      "mask": [
+        "241",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "378": {
+    "inputs": {
+      "images": [
+        "361",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "412": {
+    "inputs": {
+      "width": [
+        "94",
+        0
+      ],
+      "height": [
+        "94",
+        1
+      ],
+      "interpolation": "nearest-exact",
+      "method": "fill / crop",
+      "condition": "always",
+      "multiple_of": 0,
+      "image": [
+        "458",
+        0
+      ]
+    },
+    "class_type": "ImageResize+",
+    "_meta": {
+      "title": "🔧 Image Resize"
+    }
+  },
+  "416": {
+    "inputs": {
+      "images": [
+        "412",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "417": {
+    "inputs": {
+      "function": "round",
+      "float": [
+        "420",
+        1
+      ]
+    },
+    "class_type": "> Float to Int",
+    "_meta": {
+      "title": "😼> Float to Int"
+    }
+  },
+  "419": {
+    "inputs": {
+      "mode": "resize",
+      "supersample": "true",
+      "resampling": "lanczos",
+      "rescale_factor": 2,
+      "resize_width": [
+        "685",
+        0
+      ],
+      "resize_height": [
+        "427",
+        0
+      ],
+      "image": [
+        "76",
+        0
+      ]
+    },
+    "class_type": "Image Resize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "420": {
+    "inputs": {
+      "expression": "a/8",
+      "a": [
+        "421",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Math Expression 🐍"
+    }
+  },
+  "421": {
+    "inputs": {
+      "image": [
+        "76",
+        0
+      ]
+    },
+    "class_type": "Get Image Size",
+    "_meta": {
+      "title": "Get Image Size"
+    }
+  },
+  "423": {
+    "inputs": {
+      "expression": "a/8",
+      "a": [
+        "421",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Math Expression 🐍"
+    }
+  },
+  "424": {
+    "inputs": {
+      "function": "round",
+      "float": [
+        "423",
+        1
+      ]
+    },
+    "class_type": "> Float to Int",
+    "_meta": {
+      "title": "😼> Float to Int"
+    }
+  },
+  "425": {
+    "inputs": {
+      "images": [
+        "419",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "427": {
+    "inputs": {
+      "expression": "a*8",
+      "a": [
+        "424",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Math Expression 🐍"
+    }
+  },
+  "430": {
+    "inputs": {
+      "image": [
+        "76",
+        0
+      ]
+    },
+    "class_type": "Get Image Size",
+    "_meta": {
+      "title": "Get Image Size"
+    }
+  },
+  "433": {
+    "inputs": {
+      "height": [
+        "430",
+        1
+      ],
+      "width": [
+        "430",
+        0
+      ],
+      "interpolation_mode": "bicubic",
+      "image": [
+        "361",
+        0
+      ]
+    },
+    "class_type": "JWImageResize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "435": {
+    "inputs": {
+      "images": [
+        "466",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "437": {
+    "inputs": {
+      "text": "720",
+      "anything": [
+        "430",
+        0
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "438": {
+    "inputs": {
+      "text": "1280",
+      "anything": [
+        "430",
+        1
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "440": {
+    "inputs": {
+      "mask": [
+        "451",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "449": {
+    "inputs": {
+      "images": [
+        "244",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "451": {
+    "inputs": {
+      "expand": 15,
+      "incremental_expandrate": 12,
+      "tapered_corners": true,
+      "flip_input": false,
+      "blur_radius": 7,
+      "lerp_alpha": 1,
+      "decay_factor": 0.6400000000000001,
+      "fill_holes": false,
+      "mask": [
+        "589",
+        0
+      ]
+    },
+    "class_type": "GrowMaskWithBlur",
+    "_meta": {
+      "title": "Grow Mask With Blur"
+    }
+  },
+  "456": {
+    "inputs": {
+      "value": false
+    },
+    "class_type": "easy boolean",
+    "_meta": {
+      "title": "Boolean"
+    }
+  },
+  "458": {
+    "inputs": {
+      "image": "313080f2-f638-45c4-bbea-57bde450115d.jpg",
+      "strip_extension": true
+    },
+    "class_type": "> Load Image",
+    "_meta": {
+      "title": "😼> Load Image"
+    }
+  },
+  "460": {
+    "inputs": {
+      "output_type": "string",
+      "*": [
+        "421",
+        0
+      ]
+    },
+    "class_type": "easy convertAnything",
+    "_meta": {
+      "title": "Convert Any"
+    }
+  },
+  "461": {
+    "inputs": {
+      "output_type": "string",
+      "*": [
+        "421",
+        1
+      ]
+    },
+    "class_type": "easy convertAnything",
+    "_meta": {
+      "title": "Convert Any"
+    }
+  },
+  "462": {
+    "inputs": {
+      "delimiter": "_",
+      "clean_whitespace": "true",
+      "text_a": [
+        "458",
+        2
+      ],
+      "text_b": [
+        "463",
+        0
+      ]
+    },
+    "class_type": "Text Concatenate",
+    "_meta": {
+      "title": "Text Concatenate"
+    }
+  },
+  "463": {
+    "inputs": {
+      "delimiter": "x",
+      "clean_whitespace": "true",
+      "text_a": [
+        "460",
+        0
+      ],
+      "text_b": [
+        "461",
+        0
+      ]
+    },
+    "class_type": "Text Concatenate",
+    "_meta": {
+      "title": "Text Concatenate"
+    }
+  },
+  "464": {
+    "inputs": {
+      "text": "313080f2-f638-45c4-bbea-57bde450115d_720x1280",
+      "anything": [
+        "462",
+        0
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "466": {
+    "inputs": {
+      "output_path": "C:\\Github\\ComfyUI_windows_portable\\output\\TagliStellantis",
+      "filename_prefix": "%",
+      "filename_delimiter": "_",
+      "filename_number_padding": 6,
+      "filename_number_start": "false",
+      "extension": "png",
+      "dpi": 72,
+      "quality": 100,
+      "optimize_image": "true",
+      "lossless_webp": "false",
+      "overwrite_mode": "false",
+      "show_history": "false",
+      "show_history_by_prefix": "true",
+      "embed_workflow": "true",
+      "show_previews": "true",
+      "images": [
+        "433",
+        0
+      ]
+    },
+    "class_type": "Image Save",
+    "_meta": {
+      "title": "Image Save"
+    }
+  },
+  "468": {
+    "inputs": {
+      "a": [
+        "283",
+        1
+      ],
+      "b": [
+        "284",
+        1
+      ]
+    },
+    "class_type": "JWFloatMin",
+    "_meta": {
+      "title": "Float Minimum"
+    }
+  },
+  "470": {
+    "inputs": {
+      "x": 0,
+      "y": 0,
+      "resize_source": false,
+      "destination": [
+        "277",
+        0
+      ],
+      "source": [
+        "238",
+        0
+      ],
+      "mask": [
+        "451",
+        0
+      ]
+    },
+    "class_type": "ImageCompositeMasked",
+    "_meta": {
+      "title": "ImageCompositeMasked"
+    }
+  },
+  "471": {
+    "inputs": {
+      "images": [
+        "470",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "472": {
+    "inputs": {
+      "x": 0,
+      "y": 0,
+      "resize_source": false,
+      "destination": [
+        "139",
+        0
+      ],
+      "source": [
+        "238",
+        0
+      ],
+      "mask": [
+        "451",
+        0
+      ]
+    },
+    "class_type": "ImageCompositeMasked",
+    "_meta": {
+      "title": "ImageCompositeMasked"
+    }
+  },
+  "473": {
+    "inputs": {
+      "image": [
+        "76",
+        0
+      ]
+    },
+    "class_type": "GetImageSize+",
+    "_meta": {
+      "title": "🔧 Get Image Size"
+    }
+  },
+  "474": {
+    "inputs": {
+      "condition": "CUSTOM",
+      "require_inputs": true,
+      "NOT": false,
+      "custom_expression": "a < 400 or b < 400",
+      "A": [
+        "473",
+        0
+      ],
+      "B": [
+        "473",
+        1
+      ],
+      "TRUE_IN": [
+        "476",
+        0
+      ],
+      "FALSE_IN": [
+        "475",
+        0
+      ]
+    },
+    "class_type": "IfConditionSelector",
+    "_meta": {
+      "title": "🔀 IF (Condition Selector)"
+    }
+  },
+  "475": {
+    "inputs": {
+      "value": 1.0000000000000002
+    },
+    "class_type": "easy float",
+    "_meta": {
+      "title": "Float"
+    }
+  },
+  "476": {
+    "inputs": {
+      "value": 0
+    },
+    "class_type": "easy float",
+    "_meta": {
+      "title": "Float"
+    }
+  },
+  "480": {
+    "inputs": {
+      "condition": "A == B",
+      "require_inputs": true,
+      "NOT": true,
+      "custom_expression": "a < 400 or b < 400",
+      "A": [
+        "474",
+        0
+      ],
+      "B": [
+        "456",
+        0
+      ],
+      "TRUE_IN": [
+        "481",
+        0
+      ],
+      "FALSE_IN": [
+        "475",
+        0
+      ]
+    },
+    "class_type": "IfConditionSelector",
+    "_meta": {
+      "title": "🔀 IF (Condition Selector)"
+    }
+  },
+  "481": {
+    "inputs": {
+      "value": 2.0000000000000004
+    },
+    "class_type": "easy float",
+    "_meta": {
+      "title": "Float"
+    }
+  },
+  "482": {
+    "inputs": {
+      "mode": [
+        "480",
+        0
+      ],
+      "supersample": "true",
+      "resampling": "lanczos",
+      "rescale_factor": 2,
+      "resize_width": 1024,
+      "resize_height": 1536,
+      "image": [
+        "76",
+        0
+      ]
+    },
+    "class_type": "Image Resize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "487": {
+    "inputs": {
+      "expression": "a + (b-c)/2",
+      "a": [
+        "528",
+        2
+      ],
+      "b": [
+        "527",
+        1
+      ],
+      "c": [
+        "537",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "centratura x in bounding box destinazione"
+    }
+  },
+  "491": {
+    "inputs": {
+      "expression": "a + (b-c)/2",
+      "a": [
+        "528",
+        3
+      ],
+      "b": [
+        "526",
+        1
+      ],
+      "c": [
+        "538",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "centratura y in bounding box destinazione"
+    }
+  },
+  "494": {
+    "inputs": {
+      "mode": "rescale",
+      "supersample": "true",
+      "resampling": "lanczos",
+      "rescale_factor": [
+        "533",
+        0
+      ],
+      "resize_width": 1025,
+      "resize_height": 1536,
+      "image": [
+        "458",
+        0
+      ]
+    },
+    "class_type": "Image Resize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "495": {
+    "inputs": {
+      "overlay_resize": "None",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "558",
+        0
+      ],
+      "y_offset": [
+        "559",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "419",
+        0
+      ],
+      "overlay_image": [
+        "494",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "496": {
+    "inputs": {
+      "images": [
+        "495",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "503": {
+    "inputs": {
+      "mask": [
+        "528",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "504": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "528",
+        3
+      ],
+      "b": [
+        "528",
+        5
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "yMax"
+    }
+  },
+  "513": {
+    "inputs": {
+      "images": [
+        "528",
+        1
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "525": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "528",
+        2
+      ],
+      "b": [
+        "528",
+        4
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "xMax"
+    }
+  },
+  "526": {
+    "inputs": {
+      "expression": "(b - a)",
+      "a": [
+        "528",
+        3
+      ],
+      "b": [
+        "504",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ y"
+    }
+  },
+  "527": {
+    "inputs": {
+      "expression": "(b - a) ",
+      "a": [
+        "528",
+        2
+      ],
+      "b": [
+        "525",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ x"
+    }
+  },
+  "528": {
+    "inputs": {
+      "padding": 0,
+      "blur": 0,
+      "mask": [
+        "541",
+        0
+      ]
+    },
+    "class_type": "MaskBoundingBox+",
+    "_meta": {
+      "title": "🔧 Mask Bounding Box"
+    }
+  },
+  "529": {
+    "inputs": {
+      "image": "DESK_HP-1440x536.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "533": {
+    "inputs": {
+      "a": [
+        "534",
+        1
+      ],
+      "b": [
+        "535",
+        1
+      ]
+    },
+    "class_type": "JWFloatMin",
+    "_meta": {
+      "title": "Float Minimum"
+    }
+  },
+  "534": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "72",
+        1
+      ],
+      "b": [
+        "527",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto x"
+    }
+  },
+  "535": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "90",
+        1
+      ],
+      "b": [
+        "526",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto y"
+    }
+  },
+  "537": {
+    "inputs": {
+      "expression": "a*b",
+      "a": [
+        "72",
+        1
+      ],
+      "b": [
+        "533",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "New width"
+    }
+  },
+  "538": {
+    "inputs": {
+      "expression": "a*b",
+      "a": [
+        "90",
+        1
+      ],
+      "b": [
+        "533",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "New height"
+    }
+  },
+  "540": {
+    "inputs": {
+      "mask": [
+        "541",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "541": {
+    "inputs": {
+      "invert": false,
+      "red": 255,
+      "green": 255,
+      "blue": 255,
+      "threshold": 10,
+      "per_batch": 16,
+      "images": [
+        "529",
+        0
+      ]
+    },
+    "class_type": "ColorToMask",
+    "_meta": {
+      "title": "Color To Mask"
+    }
+  },
+  "551": {
+    "inputs": {
+      "images": [
+        "494",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "554": {
+    "inputs": {
+      "text": "516",
+      "anything": [
+        "251",
+        2
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "555": {
+    "inputs": {
+      "text": "452",
+      "anything": [
+        "251",
+        3
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "556": {
+    "inputs": {
+      "text": "581",
+      "anything": [
+        "528",
+        2
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "557": {
+    "inputs": {
+      "text": "60",
+      "anything": [
+        "528",
+        3
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "558": {
+    "inputs": {
+      "expression": "c-(a*b)",
+      "a": [
+        "251",
+        2
+      ],
+      "b": [
+        "533",
+        0
+      ],
+      "c": [
+        "487",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "riposiziono tenendo conto di x riscalata"
+    }
+  },
+  "559": {
+    "inputs": {
+      "expression": "c-(a*b)",
+      "a": [
+        "251",
+        3
+      ],
+      "b": [
+        "533",
+        0
+      ],
+      "c": [
+        "491",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "riposiziono tenendo conto di y riscalata"
+    }
+  },
+  "564": {
+    "inputs": {
+      "image": "pasted/image (90).png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "566": {
+    "inputs": {
+      "boolean": [
+        "823",
+        0
+      ],
+      "on_true": [
+        "567",
+        0
+      ],
+      "on_false": [
+        "276",
+        0
+      ]
+    },
+    "class_type": "Switch mask [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch mask"
+    }
+  },
+  "567": {
+    "inputs": {
+      "invert": false,
+      "red": 255,
+      "green": 255,
+      "blue": 255,
+      "threshold": 10,
+      "per_batch": 16,
+      "images": [
+        "564",
+        0
+      ]
+    },
+    "class_type": "ColorToMask",
+    "_meta": {
+      "title": "Color To Mask"
+    }
+  },
+  "570": {
+    "inputs": {
+      "red": 255,
+      "green": 255,
+      "blue": 255,
+      "height": [
+        "185",
+        1
+      ],
+      "width": [
+        "185",
+        0
+      ],
+      "hex": ""
+    },
+    "class_type": "SolidColorRGB",
+    "_meta": {
+      "title": "Solid Color RGB"
+    }
+  },
+  "571": {
+    "inputs": {
+      "red": 0,
+      "green": 0,
+      "blue": 0,
+      "height": [
+        "94",
+        1
+      ],
+      "width": [
+        "94",
+        0
+      ],
+      "hex": ""
+    },
+    "class_type": "SolidColorRGB",
+    "_meta": {
+      "title": "Solid Color RGB"
+    }
+  },
+  "582": {
+    "inputs": {
+      "mode": "rescale",
+      "supersample": "true",
+      "resampling": "lanczos",
+      "rescale_factor": [
+        "533",
+        0
+      ],
+      "resize_width": 1025,
+      "resize_height": 1536,
+      "image": [
+        "570",
+        0
+      ]
+    },
+    "class_type": "Image Resize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "583": {
+    "inputs": {
+      "overlay_resize": "None",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "558",
+        0
+      ],
+      "y_offset": [
+        "559",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "571",
+        0
+      ],
+      "overlay_image": [
+        "582",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "584": {
+    "inputs": {
+      "images": [
+        "582",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "585": {
+    "inputs": {
+      "images": [
+        "583",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "587": {
+    "inputs": {
+      "value": false
+    },
+    "class_type": "easy boolean",
+    "_meta": {
+      "title": "Boolean"
+    }
+  },
+  "589": {
+    "inputs": {
+      "boolean": [
+        "587",
+        0
+      ],
+      "on_true": [
+        "692",
+        0
+      ],
+      "on_false": [
+        "351",
+        0
+      ]
+    },
+    "class_type": "Switch mask [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch mask"
+    }
+  },
+  "590": {
+    "inputs": {
+      "boolean": [
+        "587",
+        0
+      ],
+      "on_true": [
+        "495",
+        0
+      ],
+      "on_false": [
+        "300",
+        0
+      ]
+    },
+    "class_type": "Switch image [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch image"
+    }
+  },
+  "591": {
+    "inputs": {
+      "channel": "red",
+      "image": [
+        "583",
+        0
+      ]
+    },
+    "class_type": "ImageToMask",
+    "_meta": {
+      "title": "Convert Image to Mask"
+    }
+  },
+  "593": {
+    "inputs": {
+      "images": [
+        "590",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "596": {
+    "inputs": {
+      "boolean": [
+        "587",
+        0
+      ],
+      "on_true": [
+        "811",
+        0
+      ],
+      "on_false": [
+        "312",
+        0
+      ]
+    },
+    "class_type": "Switch image [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch image"
+    }
+  },
+  "598": {
+    "inputs": {
+      "images": [
+        "811",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "601": {
+    "inputs": {
+      "invert": false,
+      "red": 255,
+      "green": 0,
+      "blue": 0,
+      "threshold": 10,
+      "per_batch": 16,
+      "images": [
+        "529",
+        0
+      ]
+    },
+    "class_type": "ColorToMask",
+    "_meta": {
+      "title": "Color To Mask"
+    }
+  },
+  "603": {
+    "inputs": {
+      "invert": false,
+      "red": 0,
+      "green": 255,
+      "blue": 0,
+      "threshold": 10,
+      "per_batch": 16,
+      "images": [
+        "529",
+        0
+      ]
+    },
+    "class_type": "ColorToMask",
+    "_meta": {
+      "title": "Color To Mask"
+    }
+  },
+  "606": {
+    "inputs": {
+      "mask": [
+        "603",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "607": {
+    "inputs": {
+      "padding": 0,
+      "blur": 0,
+      "mask": [
+        "708",
+        0
+      ]
+    },
+    "class_type": "MaskBoundingBox+",
+    "_meta": {
+      "title": "🔧 Mask Bounding Box"
+    }
+  },
+  "608": {
+    "inputs": {
+      "images": [
+        "607",
+        1
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "609": {
+    "inputs": {
+      "mask": [
+        "607",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "610": {
+    "inputs": {
+      "text": "581",
+      "anything": [
+        "607",
+        2
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "611": {
+    "inputs": {
+      "text": "60",
+      "anything": [
+        "607",
+        3
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "612": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "607",
+        2
+      ],
+      "b": [
+        "607",
+        4
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "xMax"
+    }
+  },
+  "613": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "607",
+        3
+      ],
+      "b": [
+        "607",
+        5
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "yMax"
+    }
+  },
+  "614": {
+    "inputs": {
+      "expression": "(b - a) ",
+      "a": [
+        "607",
+        2
+      ],
+      "b": [
+        "612",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ x"
+    }
+  },
+  "615": {
+    "inputs": {
+      "expression": "(b - a)",
+      "a": [
+        "607",
+        3
+      ],
+      "b": [
+        "613",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ y"
+    }
+  },
+  "618": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "642",
+        0
+      ],
+      "b": [
+        "614",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto x"
+    }
+  },
+  "619": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "642",
+        1
+      ],
+      "b": [
+        "615",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto y"
+    }
+  },
+  "620": {
+    "inputs": {
+      "expression": "a*b",
+      "a": [
+        "642",
+        0
+      ],
+      "b": [
+        "631",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "New width"
+    }
+  },
+  "621": {
+    "inputs": {
+      "expression": "a*b",
+      "a": [
+        "642",
+        1
+      ],
+      "b": [
+        "631",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "New height"
+    }
+  },
+  "622": {
+    "inputs": {
+      "expression": "a+(b-c)/2",
+      "a": [
+        "607",
+        2
+      ],
+      "b": [
+        "614",
+        1
+      ],
+      "c": [
+        "620",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "centratura x in bounding box destinazione"
+    }
+  },
+  "623": {
+    "inputs": {
+      "expression": "a+(b-c)/2",
+      "a": [
+        "607",
+        3
+      ],
+      "b": [
+        "615",
+        1
+      ],
+      "c": [
+        "621",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "centratura y in bounding box destinazione"
+    }
+  },
+  "624": {
+    "inputs": {
+      "images": [
+        "632",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "625": {
+    "inputs": {
+      "images": [
+        "720",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "626": {
+    "inputs": {
+      "red": 0,
+      "green": 0,
+      "blue": 0,
+      "height": [
+        "94",
+        1
+      ],
+      "width": [
+        "94",
+        0
+      ],
+      "hex": ""
+    },
+    "class_type": "SolidColorRGB",
+    "_meta": {
+      "title": "Solid Color RGB"
+    }
+  },
+  "630": {
+    "inputs": {
+      "images": [
+        "688",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "631": {
+    "inputs": {
+      "a": [
+        "618",
+        1
+      ],
+      "b": [
+        "619",
+        1
+      ]
+    },
+    "class_type": "JWFloatMin",
+    "_meta": {
+      "title": "Float Minimum"
+    }
+  },
+  "632": {
+    "inputs": {
+      "mode": "rescale",
+      "supersample": "true",
+      "resampling": "lanczos",
+      "rescale_factor": [
+        "631",
+        0
+      ],
+      "resize_width": 1025,
+      "resize_height": 1536,
+      "image": [
+        "640",
+        0
+      ]
+    },
+    "class_type": "Image Resize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "633": {
+    "inputs": {
+      "red": 255,
+      "green": 255,
+      "blue": 255,
+      "height": [
+        "642",
+        1
+      ],
+      "width": [
+        "642",
+        0
+      ],
+      "hex": ""
+    },
+    "class_type": "SolidColorRGB",
+    "_meta": {
+      "title": "Solid Color RGB"
+    }
+  },
+  "634": {
+    "inputs": {
+      "overlay_resize": "None",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "622",
+        0
+      ],
+      "y_offset": [
+        "623",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "626",
+        0
+      ],
+      "overlay_image": [
+        "688",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "635": {
+    "inputs": {
+      "images": [
+        "634",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "636": {
+    "inputs": {
+      "overlay_resize": "None",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "622",
+        0
+      ],
+      "y_offset": [
+        "623",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "686",
+        0
+      ],
+      "overlay_image": [
+        "632",
+        0
+      ],
+      "optional_mask": [
+        "640",
+        1
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "637": {
+    "inputs": {
+      "channel": "red",
+      "image": [
+        "634",
+        0
+      ]
+    },
+    "class_type": "ImageToMask",
+    "_meta": {
+      "title": "Convert Image to Mask"
+    }
+  },
+  "640": {
+    "inputs": {
+      "image": "logo-drivalia.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "642": {
+    "inputs": {
+      "image": [
+        "640",
+        0
+      ]
+    },
+    "class_type": "Get Image Size",
+    "_meta": {
+      "title": "Get Image Size"
+    }
+  },
+  "648": {
+    "inputs": {
+      "text": "Zero emissioni.\nTante emozioni.",
+      "font_size": [
+        "674",
+        0
+      ],
+      "font": "ariblk.ttf",
+      "fill_color_hex": "#FFFFFF",
+      "stroke_color_hex": "#000000",
+      "stroke_thickness": 0,
+      "padding": 0,
+      "horizontal_alignment": "left",
+      "vertical_alignment": "middle",
+      "x_shift": 0,
+      "y_shift": 0,
+      "image": [
+        "676",
+        0
+      ]
+    },
+    "class_type": "Text Overlay",
+    "_meta": {
+      "title": "Text Overlay"
+    }
+  },
+  "662": {
+    "inputs": {
+      "images": [
+        "648",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "663": {
+    "inputs": {
+      "images": [
+        "669",
+        1
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "664": {
+    "inputs": {
+      "mask": [
+        "669",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "665": {
+    "inputs": {
+      "text": "581",
+      "anything": [
+        "669",
+        2
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "666": {
+    "inputs": {
+      "text": "60",
+      "anything": [
+        "669",
+        3
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "667": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "669",
+        2
+      ],
+      "b": [
+        "669",
+        4
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "xMax"
+    }
+  },
+  "669": {
+    "inputs": {
+      "padding": 0,
+      "blur": 0,
+      "mask": [
+        "711",
+        0
+      ]
+    },
+    "class_type": "MaskBoundingBox+",
+    "_meta": {
+      "title": "🔧 Mask Bounding Box"
+    }
+  },
+  "670": {
+    "inputs": {
+      "expression": "(b - a) ",
+      "a": [
+        "669",
+        2
+      ],
+      "b": [
+        "667",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ x"
+    }
+  },
+  "671": {
+    "inputs": {
+      "expression": "(b - a)",
+      "a": [
+        "669",
+        3
+      ],
+      "b": [
+        "687",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ y"
+    }
+  },
+  "673": {
+    "inputs": {
+      "text": "96",
+      "anything": [
+        "674",
+        0
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "674": {
+    "inputs": {
+      "expression": "a/8",
+      "a": [
+        "670",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Math Expression 🐍"
+    }
+  },
+  "676": {
+    "inputs": {
+      "width": [
+        "94",
+        0
+      ],
+      "height": [
+        "94",
+        1
+      ],
+      "batch_size": 1,
+      "color": 0
+    },
+    "class_type": "EmptyImage",
+    "_meta": {
+      "title": "EmptyImage"
+    }
+  },
+  "685": {
+    "inputs": {
+      "expression": "a*8",
+      "a": [
+        "417",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Math Expression 🐍"
+    }
+  },
+  "686": {
+    "inputs": {
+      "x": 0,
+      "y": 0,
+      "resize_source": false,
+      "destination": [
+        "495",
+        0
+      ],
+      "source": [
+        "238",
+        0
+      ],
+      "mask": [
+        "734",
+        0
+      ]
+    },
+    "class_type": "ImageCompositeMasked",
+    "_meta": {
+      "title": "ImageCompositeMasked"
+    }
+  },
+  "687": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "669",
+        3
+      ],
+      "b": [
+        "669",
+        5
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "yMax"
+    }
+  },
+  "688": {
+    "inputs": {
+      "mode": "rescale",
+      "supersample": "true",
+      "resampling": "lanczos",
+      "rescale_factor": [
+        "631",
+        0
+      ],
+      "resize_width": 1024,
+      "resize_height": 1536,
+      "image": [
+        "696",
+        0
+      ]
+    },
+    "class_type": "Image Resize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "689": {
+    "inputs": {
+      "gpu": true,
+      "detect": "choose",
+      "language_list": "English",
+      "language_name": "ch_sim,en",
+      "image": [
+        "458",
+        0
+      ]
+    },
+    "class_type": "Apply EasyOCR",
+    "_meta": {
+      "title": "Apply EasyOCR"
+    }
+  },
+  "691": {
+    "inputs": {
+      "detect": "input",
+      "label_name": [
+        "22",
+        0
+      ],
+      "label_list": "person",
+      "json_type": "Labelme",
+      "threshold": 0.25,
+      "yolov8_model": [
+        "17",
+        0
+      ],
+      "image": [
+        "458",
+        0
+      ]
+    },
+    "class_type": "Apply Yolov8 Model",
+    "_meta": {
+      "title": "Apply Yolov8 Model Detect"
+    }
+  },
+  "692": {
+    "inputs": {
+      "mask": [
+        "591",
+        0
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "InvertMask"
+    }
+  },
+  "693": {
+    "inputs": {
+      "expand": 7,
+      "tapered_corners": false,
+      "mask": [
+        "591",
+        0
+      ]
+    },
+    "class_type": "GrowMask",
+    "_meta": {
+      "title": "GrowMask"
+    }
+  },
+  "696": {
+    "inputs": {
+      "mask": [
+        "698",
+        0
+      ]
+    },
+    "class_type": "MaskToImage",
+    "_meta": {
+      "title": "Convert Mask to Image"
+    }
+  },
+  "697": {
+    "inputs": {
+      "mask": [
+        "637",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "698": {
+    "inputs": {
+      "mask": [
+        "640",
+        1
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "InvertMask"
+    }
+  },
+  "706": {
+    "inputs": {
+      "mask": [
+        "601",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "708": {
+    "inputs": {
+      "boolean": [
+        "710",
+        0
+      ],
+      "on_true": [
+        "541",
+        0
+      ],
+      "on_false": [
+        "601",
+        0
+      ]
+    },
+    "class_type": "Switch mask [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch mask"
+    }
+  },
+  "710": {
+    "inputs": {
+      "mask": [
+        "601",
+        0
+      ]
+    },
+    "class_type": "easy isMaskEmpty",
+    "_meta": {
+      "title": "Is Mask Empty"
+    }
+  },
+  "711": {
+    "inputs": {
+      "boolean": [
+        "714",
+        0
+      ],
+      "on_true": [
+        "541",
+        0
+      ],
+      "on_false": [
+        "603",
+        0
+      ]
+    },
+    "class_type": "Switch mask [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch mask"
+    }
+  },
+  "714": {
+    "inputs": {
+      "mask": [
+        "603",
+        0
+      ]
+    },
+    "class_type": "easy isMaskEmpty",
+    "_meta": {
+      "title": "Is Mask Empty"
+    }
+  },
+  "720": {
+    "inputs": {
+      "boolean": [
+        "710",
+        0
+      ],
+      "on_true": [
+        "686",
+        0
+      ],
+      "on_false": [
+        "636",
+        0
+      ]
+    },
+    "class_type": "Switch image [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch image"
+    }
+  },
+  "723": {
+    "inputs": {
+      "rgthree_comparer": {
+        "images": [
+          {
+            "name": "A",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_zzoku_00061_.png&type=temp&subfolder=&rand=0.24583117723049352"
+          },
+          {
+            "name": "B",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_zzoku_00062_.png&type=temp&subfolder=&rand=0.17687718518648543"
+          }
+        ]
+      },
+      "image_a": [
+        "726",
+        0
+      ],
+      "image_b": [
+        "725",
+        0
+      ]
+    },
+    "class_type": "Image Comparer (rgthree)",
+    "_meta": {
+      "title": "Image Comparer (rgthree)"
+    }
+  },
+  "725": {
+    "inputs": {
+      "mask": [
+        "589",
+        0
+      ]
+    },
+    "class_type": "MaskToImage",
+    "_meta": {
+      "title": "Convert Mask to Image"
+    }
+  },
+  "726": {
+    "inputs": {
+      "mask": [
+        "241",
+        0
+      ]
+    },
+    "class_type": "MaskToImage",
+    "_meta": {
+      "title": "Convert Mask to Image"
+    }
+  },
+  "728": {
+    "inputs": {
+      "mask": [
+        "692",
+        0
+      ]
+    },
+    "class_type": "MaskToImage",
+    "_meta": {
+      "title": "Convert Mask to Image"
+    }
+  },
+  "729": {
+    "inputs": {
+      "mask": [
+        "734",
+        0
+      ]
+    },
+    "class_type": "MaskToImage",
+    "_meta": {
+      "title": "Convert Mask to Image"
+    }
+  },
+  "730": {
+    "inputs": {
+      "rgthree_comparer": {
+        "images": [
+          {
+            "name": "A",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_ztcpo_00021_.png&type=temp&subfolder=&rand=0.07383416532641607"
+          },
+          {
+            "name": "B",
+            "selected": true,
+            "url": "/api/view?filename=rgthree.compare._temp_ztcpo_00022_.png&type=temp&subfolder=&rand=0.301960681501822"
+          }
+        ]
+      },
+      "image_a": [
+        "728",
+        0
+      ],
+      "image_b": [
+        "729",
+        0
+      ]
+    },
+    "class_type": "Image Comparer (rgthree)",
+    "_meta": {
+      "title": "Image Comparer (rgthree)"
+    }
+  },
+  "731": {
+    "inputs": {
+      "expand": 75,
+      "tapered_corners": false,
+      "mask": [
+        "692",
+        0
+      ]
+    },
+    "class_type": "GrowMask",
+    "_meta": {
+      "title": "GrowMask"
+    }
+  },
+  "734": {
+    "inputs": {
+      "kernel_size": 30,
+      "sigma": 10,
+      "mask": [
+        "731",
+        0
+      ]
+    },
+    "class_type": "ImpactGaussianBlurMask",
+    "_meta": {
+      "title": "Gaussian Blur Mask"
+    }
+  },
+  "738": {
+    "inputs": {
+      "channel": "red",
+      "image": [
+        "648",
+        0
+      ]
+    },
+    "class_type": "ImageToMask",
+    "_meta": {
+      "title": "Convert Image to Mask"
+    }
+  },
+  "739": {
+    "inputs": {
+      "images": [
+        "747",
+        1
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "740": {
+    "inputs": {
+      "mask": [
+        "747",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "741": {
+    "inputs": {
+      "text": "581",
+      "anything": [
+        "747",
+        2
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "742": {
+    "inputs": {
+      "text": "60",
+      "anything": [
+        "747",
+        3
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "743": {
+    "inputs": {
+      "expression": "(b - a) ",
+      "a": [
+        "747",
+        2
+      ],
+      "b": [
+        "746",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ x"
+    }
+  },
+  "744": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "747",
+        3
+      ],
+      "b": [
+        "747",
+        5
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "yMax"
+    }
+  },
+  "745": {
+    "inputs": {
+      "expression": "(b - a)",
+      "a": [
+        "747",
+        3
+      ],
+      "b": [
+        "744",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ y"
+    }
+  },
+  "746": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "747",
+        2
+      ],
+      "b": [
+        "747",
+        4
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "xMax"
+    }
+  },
+  "747": {
+    "inputs": {
+      "padding": 0,
+      "blur": 0,
+      "mask": [
+        "764",
+        0
+      ]
+    },
+    "class_type": "MaskBoundingBox+",
+    "_meta": {
+      "title": "🔧 Mask Bounding Box"
+    }
+  },
+  "749": {
+    "inputs": {
+      "images": [
+        "761",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "750": {
+    "inputs": {
+      "a": [
+        "752",
+        1
+      ],
+      "b": [
+        "751",
+        1
+      ]
+    },
+    "class_type": "JWFloatMin",
+    "_meta": {
+      "title": "Float Minimum"
+    }
+  },
+  "751": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "745",
+        1
+      ],
+      "b": [
+        "671",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto y"
+    }
+  },
+  "752": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "743",
+        1
+      ],
+      "b": [
+        "670",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto x"
+    }
+  },
+  "753": {
+    "inputs": {
+      "expression": "c-(a*b)",
+      "a": [
+        "747",
+        3
+      ],
+      "b": [
+        "750",
+        0
+      ],
+      "c": [
+        "755",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "riposiziono tenendo conto di y riscalata"
+    }
+  },
+  "754": {
+    "inputs": {
+      "expression": "a + (b-c)/2",
+      "a": [
+        "669",
+        2
+      ],
+      "b": [
+        "670",
+        0
+      ],
+      "c": [
+        "756",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "centratura x in bounding box destinazione"
+    }
+  },
+  "755": {
+    "inputs": {
+      "expression": "a + (b-c)/2",
+      "a": [
+        "669",
+        3
+      ],
+      "b": [
+        "671",
+        0
+      ],
+      "c": [
+        "757",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "centratura y in bounding box destinazione"
+    }
+  },
+  "756": {
+    "inputs": {
+      "expression": "a*b",
+      "a": [
+        "743",
+        1
+      ],
+      "b": [
+        "750",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "New width"
+    }
+  },
+  "757": {
+    "inputs": {
+      "expression": "a*b",
+      "a": [
+        "745",
+        1
+      ],
+      "b": [
+        "750",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "New height"
+    }
+  },
+  "758": {
+    "inputs": {
+      "images": [
+        "760",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "759": {
+    "inputs": {
+      "expression": "c-(a*b)",
+      "a": [
+        "747",
+        2
+      ],
+      "b": [
+        "750",
+        0
+      ],
+      "c": [
+        "754",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "riposiziono tenendo conto di x riscalata"
+    }
+  },
+  "760": {
+    "inputs": {
+      "overlay_resize": "None",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "754",
+        0
+      ],
+      "y_offset": [
+        "755",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "720",
+        0
+      ],
+      "overlay_image": [
+        "761",
+        0
+      ],
+      "optional_mask": [
+        "763",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "761": {
+    "inputs": {
+      "mode": "rescale",
+      "supersample": "true",
+      "resampling": "lanczos",
+      "rescale_factor": [
+        "750",
+        0
+      ],
+      "resize_width": 1025,
+      "resize_height": 1536,
+      "image": [
+        "747",
+        1
+      ]
+    },
+    "class_type": "Image Resize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "763": {
+    "inputs": {
+      "mask": [
+        "747",
+        0
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "InvertMask"
+    }
+  },
+  "764": {
+    "inputs": {
+      "boolean": [
+        "714",
+        0
+      ],
+      "on_true": [
+        "541",
+        0
+      ],
+      "on_false": [
+        "738",
+        0
+      ]
+    },
+    "class_type": "Switch mask [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch mask"
+    }
+  },
+  "765": {
+    "inputs": {
+      "boolean": [
+        "714",
+        0
+      ],
+      "on_true": [
+        "720",
+        0
+      ],
+      "on_false": [
+        "760",
+        0
+      ]
+    },
+    "class_type": "Switch image [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch image"
+    }
+  },
+  "767": {
+    "inputs": {
+      "value": 720
+    },
+    "class_type": "easy int",
+    "_meta": {
+      "title": "Int"
+    }
+  },
+  "768": {
+    "inputs": {
+      "value": 1280
+    },
+    "class_type": "easy int",
+    "_meta": {
+      "title": "Int"
+    }
+  },
+  "770": {
+    "inputs": {
+      "boolean_value": [
+        "587",
+        0
+      ],
+      "int_false": [
+        "767",
+        0
+      ],
+      "int_true": [
+        "773",
+        0
+      ]
+    },
+    "class_type": "CR Int Input Switch JK",
+    "_meta": {
+      "title": "Int Input Switch JK🐉"
+    }
+  },
+  "772": {
+    "inputs": {
+      "boolean_value": [
+        "587",
+        0
+      ],
+      "int_false": [
+        "768",
+        0
+      ],
+      "int_true": [
+        "773",
+        1
+      ]
+    },
+    "class_type": "CR Int Input Switch JK",
+    "_meta": {
+      "title": "Int Input Switch JK🐉"
+    }
+  },
+  "773": {
+    "inputs": {
+      "image": [
+        "529",
+        0
+      ]
+    },
+    "class_type": "Get Image Size",
+    "_meta": {
+      "title": "Get Image Size"
+    }
+  },
+  "775": {
+    "inputs": {
+      "invert": false,
+      "red": 0,
+      "green": 0,
+      "blue": 255,
+      "threshold": 10,
+      "per_batch": 16,
+      "images": [
+        "529",
+        0
+      ]
+    },
+    "class_type": "ColorToMask",
+    "_meta": {
+      "title": "Color To Mask"
+    }
+  },
+  "776": {
+    "inputs": {
+      "images": [
+        "800",
+        1
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "777": {
+    "inputs": {
+      "mask": [
+        "800",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "778": {
+    "inputs": {
+      "text": "581",
+      "anything": [
+        "800",
+        2
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "779": {
+    "inputs": {
+      "text": "60",
+      "anything": [
+        "800",
+        3
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "780": {
+    "inputs": {
+      "text": "96",
+      "anything": [
+        "813",
+        0
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "782": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "800",
+        2
+      ],
+      "b": [
+        "800",
+        4
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "xMax"
+    }
+  },
+  "783": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "800",
+        3
+      ],
+      "b": [
+        "800",
+        5
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "yMax"
+    }
+  },
+  "784": {
+    "inputs": {
+      "images": [
+        "808",
+        1
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "785": {
+    "inputs": {
+      "mask": [
+        "808",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "786": {
+    "inputs": {
+      "text": "581",
+      "anything": [
+        "808",
+        2
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "787": {
+    "inputs": {
+      "text": "60",
+      "anything": [
+        "808",
+        3
+      ]
+    },
+    "class_type": "easy showAnything",
+    "_meta": {
+      "title": "Show Any"
+    }
+  },
+  "788": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "808",
+        3
+      ],
+      "b": [
+        "808",
+        5
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "yMax"
+    }
+  },
+  "789": {
+    "inputs": {
+      "expression": "a+b",
+      "a": [
+        "808",
+        2
+      ],
+      "b": [
+        "808",
+        4
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "xMax"
+    }
+  },
+  "791": {
+    "inputs": {
+      "images": [
+        "796",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "792": {
+    "inputs": {
+      "a": [
+        "807",
+        1
+      ],
+      "b": [
+        "793",
+        1
+      ]
+    },
+    "class_type": "JWFloatMin",
+    "_meta": {
+      "title": "Float Minimum"
+    }
+  },
+  "793": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "798",
+        1
+      ],
+      "b": [
+        "801",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto y"
+    }
+  },
+  "794": {
+    "inputs": {
+      "expression": "c-(a*b)",
+      "a": [
+        "808",
+        3
+      ],
+      "b": [
+        "792",
+        0
+      ],
+      "c": [
+        "806",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "riposiziono tenendo conto di y riscalata"
+    }
+  },
+  "795": {
+    "inputs": {
+      "expression": "a*b",
+      "a": [
+        "798",
+        1
+      ],
+      "b": [
+        "792",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "New height"
+    }
+  },
+  "796": {
+    "inputs": {
+      "mode": "rescale",
+      "supersample": "true",
+      "resampling": "lanczos",
+      "rescale_factor": [
+        "792",
+        0
+      ],
+      "resize_width": 1025,
+      "resize_height": 1536,
+      "image": [
+        "808",
+        1
+      ]
+    },
+    "class_type": "Image Resize",
+    "_meta": {
+      "title": "Image Resize"
+    }
+  },
+  "797": {
+    "inputs": {
+      "expression": "(b - a) ",
+      "a": [
+        "808",
+        2
+      ],
+      "b": [
+        "789",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ x"
+    }
+  },
+  "798": {
+    "inputs": {
+      "expression": "(b - a)",
+      "a": [
+        "808",
+        3
+      ],
+      "b": [
+        "788",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ y"
+    }
+  },
+  "799": {
+    "inputs": {
+      "expression": "(b - a) ",
+      "a": [
+        "800",
+        2
+      ],
+      "b": [
+        "782",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ x"
+    }
+  },
+  "800": {
+    "inputs": {
+      "padding": 0,
+      "blur": 0,
+      "mask": [
+        "821",
+        0
+      ]
+    },
+    "class_type": "MaskBoundingBox+",
+    "_meta": {
+      "title": "🔧 Mask Bounding Box"
+    }
+  },
+  "801": {
+    "inputs": {
+      "expression": "(b - a)",
+      "a": [
+        "800",
+        3
+      ],
+      "b": [
+        "783",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Mask dimentions Δ y"
+    }
+  },
+  "802": {
+    "inputs": {
+      "images": [
+        "810",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image"
+    }
+  },
+  "803": {
+    "inputs": {
+      "expression": "a*b",
+      "a": [
+        "797",
+        1
+      ],
+      "b": [
+        "792",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "New width"
+    }
+  },
+  "804": {
+    "inputs": {
+      "expression": "c-(a*b)",
+      "a": [
+        "808",
+        2
+      ],
+      "b": [
+        "792",
+        0
+      ],
+      "c": [
+        "805",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "riposiziono tenendo conto di x riscalata"
+    }
+  },
+  "805": {
+    "inputs": {
+      "expression": "a + (b-c)/2",
+      "a": [
+        "800",
+        2
+      ],
+      "b": [
+        "799",
+        0
+      ],
+      "c": [
+        "803",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "centratura x in bounding box destinazione"
+    }
+  },
+  "806": {
+    "inputs": {
+      "expression": "a + (b-c)/2",
+      "a": [
+        "800",
+        3
+      ],
+      "b": [
+        "801",
+        0
+      ],
+      "c": [
+        "795",
+        1
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "centratura y in bounding box destinazione"
+    }
+  },
+  "807": {
+    "inputs": {
+      "expression": "b/a",
+      "a": [
+        "797",
+        1
+      ],
+      "b": [
+        "799",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "rapporto x"
+    }
+  },
+  "808": {
+    "inputs": {
+      "padding": 0,
+      "blur": 0,
+      "mask": [
+        "812",
+        0
+      ]
+    },
+    "class_type": "MaskBoundingBox+",
+    "_meta": {
+      "title": "🔧 Mask Bounding Box"
+    }
+  },
+  "809": {
+    "inputs": {
+      "mask": [
+        "808",
+        0
+      ]
+    },
+    "class_type": "InvertMask",
+    "_meta": {
+      "title": "InvertMask"
+    }
+  },
+  "810": {
+    "inputs": {
+      "overlay_resize": "None",
+      "resize_method": "area",
+      "rescale_factor": 1,
+      "width": 512,
+      "height": 512,
+      "x_offset": [
+        "805",
+        0
+      ],
+      "y_offset": [
+        "806",
+        0
+      ],
+      "rotation": 0,
+      "opacity": 0,
+      "base_image": [
+        "765",
+        0
+      ],
+      "overlay_image": [
+        "796",
+        0
+      ],
+      "optional_mask": [
+        "809",
+        0
+      ]
+    },
+    "class_type": "Image Overlay",
+    "_meta": {
+      "title": "Image Overlay"
+    }
+  },
+  "811": {
+    "inputs": {
+      "boolean": true,
+      "on_true": [
+        "765",
+        0
+      ],
+      "on_false": [
+        "810",
+        0
+      ]
+    },
+    "class_type": "Switch image [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch image"
+    }
+  },
+  "812": {
+    "inputs": {
+      "boolean": [
+        "820",
+        0
+      ],
+      "on_true": [
+        "541",
+        0
+      ],
+      "on_false": [
+        "818",
+        0
+      ]
+    },
+    "class_type": "Switch mask [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch mask"
+    }
+  },
+  "813": {
+    "inputs": {
+      "expression": "a/8",
+      "a": [
+        "799",
+        0
+      ]
+    },
+    "class_type": "MathExpression|pysssss",
+    "_meta": {
+      "title": "Math Expression 🐍"
+    }
+  },
+  "816": {
+    "inputs": {
+      "text": "bla bla bla bla bla bla bla bla bla\nbla bla bla bla bla bla bla",
+      "font_size": [
+        "813",
+        0
+      ],
+      "font": "ariblk.ttf",
+      "fill_color_hex": "#FFFFFF",
+      "stroke_color_hex": "#000000",
+      "stroke_thickness": 0,
+      "padding": 0,
+      "horizontal_alignment": "left",
+      "vertical_alignment": "middle",
+      "x_shift": 0,
+      "y_shift": 0,
+      "image": [
+        "676",
+        0
+      ]
+    },
+    "class_type": "Text Overlay",
+    "_meta": {
+      "title": "Text Overlay"
+    }
+  },
+  "818": {
+    "inputs": {
+      "channel": "red",
+      "image": [
+        "816",
+        0
+      ]
+    },
+    "class_type": "ImageToMask",
+    "_meta": {
+      "title": "Convert Image to Mask"
+    }
+  },
+  "820": {
+    "inputs": {
+      "mask": [
+        "775",
+        0
+      ]
+    },
+    "class_type": "easy isMaskEmpty",
+    "_meta": {
+      "title": "Is Mask Empty"
+    }
+  },
+  "821": {
+    "inputs": {
+      "boolean": [
+        "820",
+        0
+      ],
+      "on_true": [
+        "541",
+        0
+      ],
+      "on_false": [
+        "775",
+        0
+      ]
+    },
+    "class_type": "Switch mask [Crystools]",
+    "_meta": {
+      "title": "🪛 Switch mask"
+    }
+  },
+  "822": {
+    "inputs": {
+      "mask": [
+        "775",
+        0
+      ]
+    },
+    "class_type": "MaskPreview+",
+    "_meta": {
+      "title": "🔧 Mask Preview"
+    }
+  },
+  "823": {
+    "inputs": {
+      "value": true
+    },
+    "class_type": "easy boolean",
+    "_meta": {
+      "title": "Boolean"
+    }
+  },
+  "825": {
+    "inputs": {
+      "number_type": "float",
+      "minimum": 1,
+      "maximum": 1000000000000,
+      "seed": 1118221408762307
+    },
+    "class_type": "Random Number",
+    "_meta": {
+      "title": "Random Number"
+    }
+  }
+}
